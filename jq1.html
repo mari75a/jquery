@@ -1,0 +1,52 @@
+<html>
+<head>
+<script src="jqmin.js"></script>
+</head>
+<body>
+
+    <h1>Example</h1>
+
+
+    <p id="msg">Welcome</p>
+    <div id="myDiv1">Hello</div>
+    <div id="mydiv2">World</div>
+    <ul id="myList">
+        <li>Item1</li>
+        <li>Item2</li>
+        <li>Item3</li>
+    </ul>
+
+
+    <button id="mybtn">Click me</button>
+    <script>
+        $(document).ready(function(){
+            $('#myDiv1').text("Department of CS");
+            $('#mydiv2').text("BCS Level II");
+            $('#mydiv2').css('font-weight','bold');
+            $('#myList').append("<li>Item4</li>");
+
+            $("p").css('background-color','yellow');
+
+            $('#myDiv1').css({
+                "background-color" : "blue",
+                "color" :  "red"
+            });
+
+            $('#mybtn').click(function(){
+                alert("You clicked ME");
+                $(this).hide();
+            });
+
+
+            $('#msg').mouseenter(function(){
+                $(this).css('background-color','red');
+            });
+
+            $('#msg').mouseleave(function(){
+                $(this).css('background-color','blue');
+            });
+        })
+    </script>
+
+</body>
+</html>
