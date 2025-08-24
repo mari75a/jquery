@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <script src="jqmin.js"></script>
+    </head>
+    <body>
+        <h1 id="lvl1">Level 1</h1>
+        <ul id="lvl1list">
+            <li>Computer system</li>
+            <li>Algebra</li>
+            <li>Java</li>
+        </ul>
+        <h1 id="lvl2">Level 2</h1>
+        <ul id="lvl2list">
+            <li>internet</li>
+            <li>Networking</li>
+            
+        </ul>
+  <img id="myimg" src="img.jpg" width="200" height="200"/>
+        <script>
+            $(document).ready(function(){
+                $('#lvl1list').hide();
+                $('#lvl1').mouseenter(function(){
+                    $('#lvl1list').show();
+                });
+
+                $('#lvl1').mouseleave(function(){
+                    $('#lvl1list').hide();
+                });
+                $('#lvl2').mouseenter(function(){
+                    $('#lvl2list').show();
+                });
+
+                $('#lvl2').mouseleave(function(){
+                    $('#lvl2list').hide();
+                });
+
+                $('#myimg').mouseenter(function(){
+                    $(this).animate({ width : "300px"},300);
+                });
+
+
+                $('#myimg').mouseleave(function(){
+                    $(this).animate({width : "200px"},300);
+                });
+            });
+        </script>
+    </body>
+</html>
